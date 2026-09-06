@@ -4,9 +4,7 @@ seaborn
 ipykernel
 matplotlib
 scikit-learn
-catboost
 xgboost
 dill
 Flask
-
 #-e .
