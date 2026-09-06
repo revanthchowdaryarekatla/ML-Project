@@ -9,8 +9,8 @@ class PredictPipeline:
         pass
     def predict(self,features):
         try:
-            model_path=f'artifacts\model.pkl'
-            preprocessor_path=f'artifacts\preprocessor.pkl'
+            model_path='artifacts/model.pkl'
+            preprocessor_path='artifacts/preprocessor.pkl'
             model=load_object(file_path=model_path)
             preprocessor=load_object(file_path=preprocessor_path)
             logging.info("imported both model and preprocessor pickle file")

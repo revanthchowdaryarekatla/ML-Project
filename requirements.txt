@@ -2,8 +2,8 @@ scikit-learn
 dill
 Flask
 pandas
+numpy
 # xgboost
-# numpy
 # seaborn
 # ipykernel
 # matplotlib
