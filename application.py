@@ -29,7 +29,10 @@ def predict_data():
         print(predict_df)
         predict_pipeline=PredictPipeline()
         results=predict_pipeline.predict(predict_df)
-        return render_template('home.html',results=results[0])
+        print(results)
+        if results[0]>100:
+            return render_template('home.html',results=100)
+        return render_template('home.html',results=round(results[0]))
 
 if __name__=='__main__':
     app.run("0.0.0.0")

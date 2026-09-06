@@ -1,7 +1,10 @@
-pandas
-numpy
 scikit-learn
-xgboost
 dill
 Flask
+# xgboost
+# pandas
+# numpy
+# seaborn
+# ipykernel
+# matplotlib
 #-e .
